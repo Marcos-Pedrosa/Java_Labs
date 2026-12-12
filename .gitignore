@@ -1,0 +1,12 @@
+# Compiled output
+bin/
+*.class
+
+# Eclipse workspace data
+.metadata/
+.recommenders/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.log
